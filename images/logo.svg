@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="여루다 로고">
+  <defs>
+    <linearGradient id="yeoruda-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E4E79" />
+      <stop offset="100%" stop-color="#00375E" />
+    </linearGradient>
+    <linearGradient id="yeoruda-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEA047" />
+      <stop offset="100%" stop-color="#D9822B" />
+    </linearGradient>
+  </defs>
+  <!-- Maritime Deep Blue Seal -->
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#yeoruda-bg)" />
+  <!-- Hand-cut Stamp Inner Border -->
+  <rect x="6" y="6" width="52" height="52" rx="14" fill="none" stroke="url(#yeoruda-gold)" stroke-width="1.8" stroke-opacity="0.9" />
+  <!-- Stylized Hangul '여' Emblem -->
+  <g fill="none" stroke="#FAF7F2" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- ㅇ circle -->
+    <circle cx="24" cy="29" r="8.5" />
+    <!-- ㅕ vertical stroke -->
+    <line x1="43" y1="18" x2="43" y2="41" />
+    <!-- ㅕ two horizontal strokes -->
+    <line x1="36" y1="25" x2="43" y2="25" />
+    <line x1="36" y1="33" x2="43" y2="33" />
+  </g>
+  <!-- Subtle Jeju Wave / Warm Bowl Accent -->
+  <path d="M18 47.5 Q32 52.5 46 47.5" fill="none" stroke="url(#yeoruda-gold)" stroke-width="2.6" stroke-linecap="round" />
+</svg>

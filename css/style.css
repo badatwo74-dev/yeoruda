@@ -1,0 +1,289 @@
+/* =========================================================
+   여루다 (YEORUDA) - Jeju Fusion Diner Stylesheet
+   Design Tokens aligned with Stitch YEORUDA Design System
+   ========================================================= */
+
+:root {
+  --color-bg: #FAF7F2;
+  --color-surface: #FAF7F2;
+  --color-surface-card: #FFFFFF;
+  --color-surface-low: #F3EFE8;
+  --color-surface-container: #EAE4DA;
+  --color-primary: #00375E;
+  --color-primary-container: #1E4E79;
+  --color-primary-light: #D0E4FF;
+  --color-secondary: #8A4500;
+  --color-secondary-accent: #D9822B;
+  --color-secondary-fixed: #FFDCC2;
+  --color-wood: #B5895A;
+  --color-accent: #C83E2B;
+  --color-ink: #14171A;
+  --color-ink-muted: #373D45;
+  --shadow-card: 0 4px 16px -2px rgba(43, 45, 47, 0.06);
+  --shadow-card-hover: 0 10px 26px -4px rgba(30, 78, 121, 0.12);
+  --shadow-float: 0 10px 28px -4px rgba(30, 78, 121, 0.16);
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-family: "Pretendard Variable", Pretendard, "Noto Sans KR", "Noto Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.65;
+    letter-spacing: -0.012em;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg);
+    overscroll-behavior-y: none;
+  }
+}
+
+/* Font utility helpers */
+.font-display {
+  font-family: "Epilogue", "Pretendard Variable", Pretendard, "Noto Sans KR", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.hero-text-shadow {
+  text-shadow:
+    0 1px 3px rgba(0, 22, 42, 0.78),
+    0 4px 18px rgba(0, 22, 42, 0.55);
+}
+
+/* Light, directional maritime navy (#1E4E79) scrim so the hero food shines brightly while keeping white text sharp */
+.hero-navy-overlay {
+  background: linear-gradient(
+    to top,
+    rgba(14, 42, 68, 0.70) 0%,
+    rgba(30, 78, 121, 0.38) 44%,
+    rgba(30, 78, 121, 0.08) 76%,
+    rgba(30, 78, 121, 0) 100%
+  );
+}
+
+@media (min-width: 768px) {
+  .hero-navy-overlay {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(14, 42, 68, 0.72) 0%,
+        rgba(30, 78, 121, 0.48) 38%,
+        rgba(30, 78, 121, 0.14) 64%,
+        rgba(30, 78, 121, 0) 88%
+      ),
+      linear-gradient(
+        to top,
+        rgba(14, 42, 68, 0.42) 0%,
+        rgba(30, 78, 121, 0) 32%
+      );
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Safe area insets */
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Hide scrollbars cleanly for horizontal pill bars */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Warm card borders & elevation from Design System */
+.diner-card {
+  background-color: var(--color-surface-card);
+  border: 1px solid rgba(181, 137, 90, 0.22);
+  box-shadow: var(--shadow-card);
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.diner-card-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card-hover);
+  border-color: rgba(181, 137, 90, 0.48);
+}
+
+.diner-card-interactive:active {
+  transform: scale(0.99);
+}
+
+.diner-card-interactive:focus-visible {
+  outline: 2px solid var(--color-primary-container);
+  outline-offset: 2px;
+}
+
+/* Modal sheet animations */
+.modal-backdrop {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms ease;
+}
+
+.modal-backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-sheet {
+  transform: translateY(28px);
+  opacity: 0.96;
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease;
+}
+
+.modal-backdrop.is-open .modal-sheet {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+@media (min-width: 640px) {
+  .modal-sheet {
+    transform: translateY(12px) scale(0.97);
+  }
+  .modal-backdrop.is-open .modal-sheet {
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Live status pulsing dot */
+@keyframes pulse-dot {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.28);
+  }
+}
+
+.status-dot-live {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+/* Toast Notification */
+.toast-container {
+  position: fixed;
+  left: 50%;
+  bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%) translateY(16px);
+  z-index: 100;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms ease, transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.toast-container.is-visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+@media (min-width: 768px) {
+  .toast-container {
+    bottom: 2rem;
+  }
+}
+
+/* GPU compositing layer for fixed header & mobile sticky CTA bar */
+header,
+.mobile-sticky-bar {
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+/* Hide mobile sticky bottom bar on desktop (> 768px) */
+@media (min-width: 769px) {
+  .mobile-sticky-bar {
+    display: none !important;
+  }
+}
+
+/* Subtle section reveal */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 320ms ease-out, transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-on-scroll.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Material Symbols alignment */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+  line-height: 1;
+  user-select: none;
+}
+
+.material-symbols-outlined.icon-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Desktop navigation active underline */
+.nav-link-desktop {
+  position: relative;
+}
+
+.nav-link-desktop::after {
+  content: "";
+  position: absolute;
+  left: 0.5rem;
+  right: 0.5rem;
+  bottom: -2px;
+  height: 2px;
+  border-radius: 9999px;
+  background-color: var(--color-primary-container);
+  transform: scaleX(0);
+  transition: transform 200ms ease;
+}
+
+.nav-link-desktop.is-active {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.nav-link-desktop.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal-on-scroll,
+  .modal-backdrop,
+  .modal-sheet,
+  .toast-container,
+  .diner-card,
+  .status-dot-live {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

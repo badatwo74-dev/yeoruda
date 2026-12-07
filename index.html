@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>여루다 (YEORUDA) | 제주시 용해로 수제 돈가스 · 중식 퓨전 식당</title>
+  <meta name="description"
+    content="제주시 용해로 61번지, 2004년부터 이어온 20년 중식 불맛 짬뽕·흑돼지 제육덮밥과 매일 직접 손질한 100% 수제 돈가스를 한 상에서 즐기는 온 가족 동네 밥집 여루다(YEORUDA).">
+  <meta name="theme-color" content="#1E4E79">
+
+  <!-- =========================================================
+       [도메인 확정 시 변경 위치]
+       배포 도메인이 정해지면 아래 'https://YOUR_DOMAIN.com'을
+       실제 도메인(예: https://yeoruda.kr)으로 일괄 교체해 주세요.
+       ========================================================= -->
+  <link rel="canonical" href="https://YOUR_DOMAIN.com/">
+
+  <!-- Open Graph (카카오톡 · 네이버 · SNS 공유 미리보기) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="여루다 (YEORUDA)">
+  <meta property="og:url" content="https://YOUR_DOMAIN.com/">
+  <meta property="og:title" content="여루다 (YEORUDA) | 제주시 용해로 수제 돈가스 · 중식 퓨전 한 끼">
+  <meta property="og:description" content="아이부터 어른까지 각자 취향대로 고르는 퓨전 한 끼. 100% 수제 돈가스 · 불맛 짬뽕 · 흑돼지 제육덮밥.">
+  <meta property="og:image" content="https://YOUR_DOMAIN.com/images/hero.jpg">
+  <meta property="og:image:secure_url" content="https://YOUR_DOMAIN.com/images/hero.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="여루다 대표 상차림 — 100% 수제 돈가스, 불맛 짬뽕, 흑돼지 제육덮밥">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="여루다 (YEORUDA) | 제주시 용해로 수제 돈가스 · 중식 퓨전 한 끼">
+  <meta name="twitter:description" content="아이부터 어른까지 각자 취향대로 고르는 퓨전 한 끼. 100% 수제 돈가스 · 불맛 짬뽕 · 흑돼지 제육덮밥.">
+  <meta name="twitter:image" content="https://YOUR_DOMAIN.com/images/hero.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="./images/logo.png">
+
+  <!-- Fonts: Pretendard (Korean UI), Epilogue (Display/Numerals), Material Symbols -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" as="style" crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;700;800&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400..700,0..1,0"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS CDN & Design System Config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#00375E',
+            'primary-container': '#1E4E79',
+            'primary-fixed': '#D0E4FF',
+            'on-primary': '#FFFFFF',
+            'on-primary-container': '#E6F1FC',
+            'on-primary-fixed-variant': '#123D63',
+            secondary: '#8A4500',
+            'secondary-accent': '#D9822B',
+            'secondary-fixed': '#FFDCC2',
+            'on-secondary-fixed-variant': '#5C2F00',
+            wood: '#B5895A',
+            error: '#C83E2B',
+            'on-error': '#FFFFFF',
+            surface: '#FAF7F2',
+            'surface-container-lowest': '#FFFFFF',
+            'surface-container-low': '#F3EFE8',
+            'surface-container': '#EAE4DA',
+            'surface-container-high': '#E1DAD0',
+            'on-surface': '#14171A',
+            'on-surface-variant': '#373D45'
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="./css/style.css">
+
+  <!-- =========================================================
+       [Firebase 설정 위치] — yeoruda-landing 프로젝트 연동 완료
+       ========================================================= -->
+  <script id="firebase-config">
+    window.FIREBASE_CONFIG = {
+      apiKey: "AIzaSyCMGOI8zA86lgQatgs7xZWw-_d3Tk5OVno",
+      authDomain: "yeoruda-landing.firebaseapp.com",
+      projectId: "yeoruda-landing",
+      storageBucket: "yeoruda-landing.firebasestorage.app",
+      messagingSenderId: "92029013721",
+      appId: "1:92029013721:web:715c7ffb4f98de58b038c8",
+      measurementId: "G-KLCQG4Z931"
+    };
+  </script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-analytics-compat.js"></script>
+</head>
+
+<body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen">
+
+  <!-- Skip Navigation for Accessibility -->
+  <a href="#main-content"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[120] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-primary focus:text-white focus:font-bold">
+    본문으로 바로가기
+  </a>
+
+  <!-- Fixed Header (Responsive: 2-row on Mobile, Single-row on Desktop) -->
+  <header
+    class="fixed top-0 inset-x-0 z-50 bg-[#FAF7F2] border-b border-wood/20 shadow-[0_2px_12px_rgba(30,78,121,0.06)] pt-safe">
+    <div class="max-w-5xl mx-auto h-16 px-4 sm:px-6 flex items-center justify-between gap-3">
+      <!-- Brand Identity -->
+      <a href="#top" class="flex items-center gap-2.5 min-w-0 group focus:outline-none">
+        <img src="./images/logo.png" alt="여루다 로고" width="44" height="44"
+          class="w-11 h-11 object-contain flex-shrink-0 drop-shadow-sm transition-transform group-hover:scale-105">
+        <div class="flex flex-col min-w-0">
+          <span
+            class="font-display text-[19px] font-extrabold text-primary tracking-tight leading-none truncate">여루다</span>
+          <span class="font-display text-[11px] font-bold text-secondary tracking-wider mt-0.5 truncate">YEORUDA</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="주 메뉴" class="hidden md:flex items-center gap-0.5 lg:gap-1.5">
+        <a href="#story" data-nav-target="story"
+          class="nav-link-desktop px-2 lg:px-3 py-2 text-[14px] lg:text-[15px] font-semibold text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap">브랜드 이야기</a>
+        <a href="#menu" data-nav-target="menu"
+          class="nav-link-desktop px-2 lg:px-3 py-2 text-[14px] lg:text-[15px] font-semibold text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap">여루다 차림표</a>
+        <button type="button" data-filter="family" data-scroll-menu
+          class="px-2 lg:px-3 py-2 text-[14px] lg:text-[15px] font-bold text-secondary hover:text-primary transition-colors inline-flex items-center gap-1 whitespace-nowrap cursor-pointer">
+          <span class="material-symbols-outlined text-[17px] lg:text-[18px]">diversity_3</span>
+          <span>가족 외식 추천</span>
+        </button>
+        <a href="#reviews" data-nav-target="reviews"
+          class="nav-link-desktop px-2 lg:px-3 py-2 text-[14px] lg:text-[15px] font-semibold text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap">한 줄 이야기</a>
+        <a href="#location" data-nav-target="location"
+          class="nav-link-desktop px-2 lg:px-3 py-2 text-[14px] lg:text-[15px] font-semibold text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap">오시는 길</a>
+      </nav>
+
+      <!-- Call CTA -->
+      <a href="tel:064-755-8717"
+        class="h-10 sm:h-11 px-3 lg:px-4 rounded-xl bg-primary-container text-on-primary text-sm font-bold flex items-center justify-center gap-1.5 shadow-sm hover:bg-primary transition-colors flex-shrink-0 whitespace-nowrap tabular-nums">
+        <span class="material-symbols-outlined text-[18px]">call</span>
+        <span class="lg:hidden">전화 755-8717</span>
+        <span class="hidden lg:inline">전화 문의 064-755-8717</span>
+      </a>
+    </div>
+
+    <!-- Mobile Sub-Navigation Bar -->
+    <div
+      class="md:hidden h-10 px-3 flex items-center overflow-x-auto no-scrollbar gap-1.5 bg-surface-container-low/95 border-t border-wood/15">
+      <a href="#story"
+        class="text-sm font-semibold text-on-surface-variant hover:text-primary whitespace-nowrap px-2.5 py-1 flex-shrink-0">브랜드 이야기</a>
+      <a href="#menu"
+        class="text-sm font-semibold text-on-surface-variant hover:text-primary whitespace-nowrap px-2.5 py-1 flex-shrink-0">여루다 차림표</a>
+      <button type="button" data-filter="family" data-scroll-menu
+        class="text-sm font-bold text-secondary hover:text-primary whitespace-nowrap px-2.5 py-1 flex-shrink-0 cursor-pointer">가족 외식 추천</button>
+      <a href="#reviews"
+        class="text-sm font-semibold text-on-surface-variant hover:text-primary whitespace-nowrap px-2.5 py-1 flex-shrink-0">한 줄 이야기</a>
+      <a href="#location"
+        class="text-sm font-semibold text-on-surface-variant hover:text-primary whitespace-nowrap px-2.5 py-1 flex-shrink-0">오시는 길</a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" class="flex-1 flex flex-col w-full pt-[104px] md:pt-16">
+
+    <!-- 1. Hero Section -->
+    <section id="top" class="relative w-full overflow-hidden bg-primary text-on-primary">
+      <div class="relative w-full min-h-[480px] md:min-h-[540px] flex items-end overflow-hidden">
+        <!-- Background Hero Video (with poster fallback) -->
+        <video id="hero-bg-video" class="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
+          autoplay muted loop playsinline preload="auto" poster="./images/hero.jpg" aria-hidden="true">
+          <source src="./videos/hero.mp4?v=2" type="video/mp4">
+        </video>
+
+        <!-- Directional Maritime Navy Overlay (bright food visibility + sharp text readability) -->
+        <div class="absolute inset-0 hero-navy-overlay" aria-hidden="true"></div>
+
+        <div class="relative z-10 max-w-5xl w-full mx-auto px-4 sm:px-6 py-10 md:py-16">
+          <div class="max-w-xl flex flex-col gap-4">
+            <!-- Status & Heritage Badges -->
+            <div class="flex flex-wrap items-center gap-2">
+              <div
+                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-error text-on-error text-[13px] font-bold shadow-sm">
+                <span class="material-symbols-outlined text-[16px]">verified</span>
+                <span>제주시 용해로 61 · 2004년부터 이어온 손맛</span>
+              </div>
+              <div id="hero-live-status"
+                class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary-container/90 text-[13px] font-semibold">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                <span>영업시간 확인 중</span>
+              </div>
+            </div>
+
+            <!-- Main Headline -->
+            <h1
+              class="font-display hero-text-shadow text-[28px] sm:text-[38px] md:text-[44px] font-extrabold text-white leading-[1.28] tracking-tight">
+              아이부터 어른까지,<br>
+              각자 취향대로 고르는<br>
+              퓨전 한 끼 — 여루다
+            </h1>
+
+            <!-- Sub-headline -->
+            <p class="hero-text-shadow text-[15px] sm:text-[17px] text-white/95 font-medium leading-[1.7] max-w-lg">
+              매일 직접 손질한 100% 수제 돈가스와 20년 중식 불맛 짬뽕·흑돼지 제육덮밥을 한 상에서 만나보세요.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row gap-2.5 pt-2">
+              <a href="#menu"
+                class="h-[52px] px-6 rounded-xl bg-error hover:bg-[#b13524] text-white text-base font-bold flex items-center justify-center gap-2 shadow-md transition-all active:scale-[0.98]">
+                <span class="material-symbols-outlined text-[20px]">restaurant_menu</span>
+                <span>대표 메뉴 보기</span>
+              </a>
+              <a href="#location"
+                class="h-[52px] px-6 rounded-xl bg-white hover:bg-surface text-primary text-base font-bold flex items-center justify-center gap-2 shadow-sm transition-all active:scale-[0.98]">
+                <span class="material-symbols-outlined text-[20px]">pin_drop</span>
+                <span>매장 위치·영업시간 확인</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Trust Highlights (Desktop/Tablet) -->
+          <div class="hidden sm:grid grid-cols-4 gap-3 mt-10 pt-6 border-t border-white/25 max-w-3xl hero-text-shadow">
+            <div class="flex items-center gap-2 text-white/95">
+              <span class="material-symbols-outlined text-secondary-fixed text-[20px]">restaurant</span>
+              <span class="text-[13px] font-semibold">매일 100% 수제 손질</span>
+            </div>
+            <div class="flex items-center gap-2 text-white/95">
+              <span class="material-symbols-outlined text-secondary-fixed text-[20px]">local_fire_department</span>
+              <span class="text-[13px] font-semibold">20년 중식 웍 불맛</span>
+            </div>
+            <div class="flex items-center gap-2 text-white/95">
+              <span class="material-symbols-outlined text-secondary-fixed text-[20px]">event_available</span>
+              <span class="text-[13px] font-semibold">일요일 정상 영업</span>
+            </div>
+            <div class="flex items-center gap-2 text-white/95">
+              <span class="material-symbols-outlined text-secondary-fixed text-[20px]">moped</span>
+              <span class="text-[13px] font-semibold">매장 · 포장 · 배달앱</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Brand Story Section ("여루다의 약속") -->
+    <section id="story" class="scroll-mt-28 md:scroll-mt-20 w-full py-12 md:py-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col gap-6 md:gap-8 reveal-on-scroll">
+        <div class="flex flex-col gap-2">
+          <div
+            class="inline-flex items-center self-start px-3.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[13px] font-bold">
+            여루다의 약속
+          </div>
+          <h2 class="font-display text-[25px] sm:text-[30px] font-extrabold text-primary leading-[1.32]">
+            정성을 모아 온 가족의 <br class="sm:hidden">한 끼를 차립니다
+          </h2>
+        </div>
+
+        <!-- Craft Story Editorial Card -->
+        <div class="diner-card rounded-2xl overflow-hidden grid grid-cols-1 md:grid-cols-12">
+          <div class="md:col-span-5 overflow-hidden bg-surface-container">
+            <img src="./images/story-craft.jpg?v=2" alt="검정 니트릴 장갑을 착용하고 매일 직접 돈가스를 손질하는 여루다의 수제 조리" loading="lazy" decoding="async"
+              class="w-full h-64 sm:h-72 md:h-full object-cover object-center">
+          </div>
+          <div class="md:col-span-7 p-6 sm:p-8 flex flex-col justify-center gap-4">
+            <div class="inline-flex items-center gap-1.5 text-[13px] font-bold text-secondary">
+              <span class="material-symbols-outlined text-[17px]">auto_awesome</span>
+              <span>순우리말 ‘여루다’ = 모으다</span>
+            </div>
+            <p class="text-base sm:text-[17px] text-on-surface leading-[1.8]">
+              ‘여루다’는 ‘모은다’라는 뜻의 순우리말로, 티끌 모아 태산이라는 성실한 마음가짐을 담았습니다.
+              2004년부터 중식 불 앞에서 다져온 조리 내공과 매일 직접 손질하는 100% 수제 원칙으로,
+              아이와 어른 모두가 편히 들러 배불리 먹고 가는 동네 밥집을 지킵니다.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span
+                class="px-3 py-1 rounded-full bg-surface-container-low text-primary text-[13px] font-semibold border border-wood/30">#2004년_중식내공</span>
+              <span
+                class="px-3 py-1 rounded-full bg-surface-container-low text-primary text-[13px] font-semibold border border-wood/30">#2015년_용해로터줏대감</span>
+              <span
+                class="px-3 py-1 rounded-full bg-surface-container-low text-primary text-[13px] font-semibold border border-wood/30">#1인주방정성</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Key Value Pillars -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <article class="diner-card rounded-xl p-5 sm:p-6 relative overflow-hidden">
+            <div class="absolute top-0 inset-x-0 h-1 bg-secondary-accent"></div>
+            <div class="flex items-start gap-3.5">
+              <div
+                class="w-10 h-10 rounded-xl bg-secondary-fixed text-on-secondary-fixed-variant flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-[22px]">thumb_up</span>
+              </div>
+              <div class="flex flex-col gap-1.5 min-w-0">
+                <h3 class="font-display text-[17px] font-bold text-primary">수제 원칙</h3>
+                <p class="text-[15px] text-on-surface-variant leading-[1.65]">
+                  기성품에 기대지 않고 매일 직접 손질해 주문 즉시 바삭하게 튀겨냅니다.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="diner-card rounded-xl p-5 sm:p-6 relative overflow-hidden">
+            <div class="absolute top-0 inset-x-0 h-1 bg-secondary-accent"></div>
+            <div class="flex items-start gap-3.5">
+              <div
+                class="w-10 h-10 rounded-xl bg-secondary-fixed text-on-secondary-fixed-variant flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-[22px]">diversity_1</span>
+              </div>
+              <div class="flex flex-col gap-1.5 min-w-0">
+                <h3 class="font-display text-[17px] font-bold text-primary">온 가족 한 상</h3>
+                <p class="text-[15px] text-on-surface-variant leading-[1.65]">
+                  아이가 잘 먹는 수제 돈가스부터 어른 입맛의 얼큰한 짬뽕·제육덮밥까지 한 식탁에 차립니다.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="diner-card rounded-xl p-5 sm:p-6 relative overflow-hidden">
+            <div class="absolute top-0 inset-x-0 h-1 bg-secondary-accent"></div>
+            <div class="flex items-start gap-3.5">
+              <div
+                class="w-10 h-10 rounded-xl bg-secondary-fixed text-on-secondary-fixed-variant flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-[22px]">soup_kitchen</span>
+              </div>
+              <div class="flex flex-col gap-1.5 min-w-0">
+                <h3 class="font-display text-[17px] font-bold text-primary">티끌 정성</h3>
+                <p class="text-[15px] text-on-surface-variant leading-[1.65]">
+                  2015년부터 용해로 골목을 지켜온 한결같은 손맛과 넉넉한 인심으로 대접합니다.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Signature & Full Menu Section ("여루다 차림표") -->
+    <section id="menu"
+      class="scroll-mt-28 md:scroll-mt-20 w-full py-12 md:py-16 bg-surface-container-low border-y border-wood/15">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col gap-6">
+        <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
+          <div class="flex flex-col gap-2">
+            <div
+              class="inline-flex items-center self-start px-3.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[13px] font-bold">
+              여루다 차림표
+            </div>
+            <h2 class="font-display text-[25px] sm:text-[30px] font-extrabold text-primary leading-[1.32]">
+              아이 입맛부터 어른 입맛까지,<br class="sm:hidden"> 여루다 차림표
+            </h2>
+          </div>
+          <p class="text-sm font-medium text-on-surface-variant">
+            메뉴를 누르면 옵션별 가격과 상세 설명을 확인할 수 있습니다.
+          </p>
+        </div>
+
+        <!-- Category Filter Chips -->
+        <div id="menu-chip-group" role="tablist" aria-label="메뉴 카테고리 필터"
+          class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
+          <button type="button" data-filter="all" aria-pressed="true"
+            class="menu-tab px-4 py-2 rounded-full text-sm font-bold bg-primary text-on-primary shadow-sm whitespace-nowrap cursor-pointer">전체보기</button>
+          <button type="button" data-filter="summer" aria-pressed="false"
+            class="menu-tab px-4 py-2 rounded-full text-sm font-semibold bg-white text-error border border-error/35 whitespace-nowrap cursor-pointer">여름
+            한정</button>
+          <button type="button" data-filter="family" aria-pressed="false"
+            class="menu-tab px-4 py-2 rounded-full text-sm font-semibold bg-white text-on-surface-variant border border-wood/30 whitespace-nowrap cursor-pointer">가족
+            외식 추천</button>
+          <button type="button" data-filter="cutlet" aria-pressed="false"
+            class="menu-tab px-4 py-2 rounded-full text-sm font-semibold bg-white text-on-surface-variant border border-wood/30 whitespace-nowrap cursor-pointer">돈가스류</button>
+          <button type="button" data-filter="noodle" aria-pressed="false"
+            class="menu-tab px-4 py-2 rounded-full text-sm font-semibold bg-white text-on-surface-variant border border-wood/30 whitespace-nowrap cursor-pointer">면류</button>
+          <button type="button" data-filter="rice" aria-pressed="false"
+            class="menu-tab px-4 py-2 rounded-full text-sm font-semibold bg-white text-on-surface-variant border border-wood/30 whitespace-nowrap cursor-pointer">덮밥·정식</button>
+          <button type="button" data-filter="side" aria-pressed="false"
+            class="menu-tab px-4 py-2 rounded-full text-sm font-semibold bg-white text-on-surface-variant border border-wood/30 whitespace-nowrap cursor-pointer">추가
+            메뉴</button>
+        </div>
+
+        <!-- 여루다 인기 조합 추천 (2단 카드, #FAF7F2 아이보리 + 2px 직각 모서리) -->
+        <div id="popular-combos-box"
+          class="bg-[#FAF7F2] border border-wood/35 rounded-[2px] p-5 sm:p-6 shadow-[0_4px_16px_-4px_rgba(43,45,47,0.06)]">
+          <div
+            class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1.5 pb-4 mb-4 border-b border-wood/30">
+            <h3 class="font-display text-[18px] sm:text-[19px] font-extrabold text-primary tracking-tight">
+              여루다 인기 조합 추천
+            </h3>
+            <span class="text-[13px] font-medium text-on-surface-variant">
+              각 메뉴를 누르면 상세 정보와 옵션을 확인할 수 있습니다
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- 카드 1: 온 가족 외식 추천 -->
+            <article
+              class="bg-white border border-wood/30 border-t-2 border-t-primary-container rounded-[2px] p-4 sm:p-5 flex flex-col justify-between gap-3.5">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span
+                    class="inline-block px-2.5 py-0.5 rounded-[2px] bg-primary-container text-white text-xs font-bold tracking-wide">
+                    온 가족 외식 추천
+                  </span>
+                  <span class="font-display text-[15px] font-extrabold text-secondary tabular-nums">
+                    합계 26,000원
+                  </span>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-1.5 text-[15px] font-bold text-on-surface leading-snug">
+                  <button type="button" data-open-menu="cutlet"
+                    class="px-2.5 py-1 rounded-[2px] bg-[#FAF7F2] border border-wood/30 hover:border-primary-container hover:text-primary transition-colors cursor-pointer">
+                    수제 돈가스<span class="ml-1 text-[13px] font-semibold text-secondary tabular-nums">(10,000원)</span>
+                  </button>
+                  <span class="text-wood font-bold" aria-hidden="true">+</span>
+                  <button type="button" data-open-menu="jjamppong"
+                    class="px-2.5 py-1 rounded-[2px] bg-[#FAF7F2] border border-wood/30 hover:border-primary-container hover:text-primary transition-colors cursor-pointer">
+                    고기 짬뽕<span class="ml-1 text-[13px] font-semibold text-secondary tabular-nums">(10,000원)</span>
+                  </button>
+                  <span class="text-wood font-bold" aria-hidden="true">+</span>
+                  <button type="button" data-open-menu="cream_shrimp"
+                    class="px-2.5 py-1 rounded-[2px] bg-[#FAF7F2] border border-wood/30 hover:border-primary-container hover:text-primary transition-colors cursor-pointer">
+                    크림새우<span class="ml-1 text-[13px] font-semibold text-secondary tabular-nums">(6,000원)</span>
+                  </button>
+                </div>
+              </div>
+
+              <p
+                class="text-[14px] sm:text-[15px] text-on-surface-variant leading-[1.65] pt-2.5 border-t border-surface-container">
+                아이는 바삭한 수제 돈가스, 어른은 얼큰한 20년 불맛 짬뽕으로 모두 만족하는 한 상
+              </p>
+            </article>
+
+            <!-- 카드 2: 든든한 2인 별미 조합 -->
+            <article
+              class="bg-white border border-wood/30 border-t-2 border-t-secondary-accent rounded-[2px] p-4 sm:p-5 flex flex-col justify-between gap-3.5">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span
+                    class="inline-block px-2.5 py-0.5 rounded-[2px] bg-secondary text-white text-xs font-bold tracking-wide">
+                    든든한 2인 별미 조합
+                  </span>
+                  <span class="font-display text-[15px] font-extrabold text-secondary tabular-nums">
+                    합계 32,000원
+                  </span>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-1.5 text-[15px] font-bold text-on-surface leading-snug">
+                  <button type="button" data-open-menu="bokkeum_jjamppong"
+                    class="px-2.5 py-1 rounded-[2px] bg-[#FAF7F2] border border-wood/30 hover:border-primary-container hover:text-primary transition-colors cursor-pointer">
+                    볶음 짬뽕 2인<span class="ml-1 text-[13px] font-semibold text-secondary tabular-nums">(20,000원)</span>
+                  </button>
+                  <span class="text-wood font-bold" aria-hidden="true">+</span>
+                  <button type="button" data-open-menu="cheese_cutlet"
+                    class="px-2.5 py-1 rounded-[2px] bg-[#FAF7F2] border border-wood/30 hover:border-primary-container hover:text-primary transition-colors cursor-pointer">
+                    치즈 돈가스<span class="ml-1 text-[13px] font-semibold text-secondary tabular-nums">(12,000원)</span>
+                  </button>
+                </div>
+              </div>
+
+              <p
+                class="text-[14px] sm:text-[15px] text-on-surface-variant leading-[1.65] pt-2.5 border-t border-surface-container">
+                매콤한 특제 볶음 짬뽕에 고소한 치즈 돈가스를 곁들이는 단골 추천 조합
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Dynamic Menu Groups Container -->
+        <div id="menu-groups-container" class="flex flex-col gap-8"></div>
+      </div>
+    </section>
+
+    <!-- 3-B. Neighbor Reviews Section ("오늘 여루다에서의 식사는 어떠셨나요?") -->
+    <section id="reviews" class="scroll-mt-28 md:scroll-mt-20 w-full py-12 md:py-16 bg-[#FAF7F2]">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col gap-6 reveal-on-scroll">
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+          <div class="flex flex-col gap-2">
+            <div
+              class="inline-flex items-center self-start px-3.5 py-1 rounded-[2px] bg-secondary-fixed text-on-secondary-fixed-variant text-[13px] font-bold">
+              이웃들의 솔직한 발자국
+            </div>
+            <h2 class="font-display text-[24px] sm:text-[30px] font-extrabold text-primary leading-[1.32]">
+              오늘 여루다에서의 식사는<br class="sm:hidden"> 어떠셨나요?
+            </h2>
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-sm text-on-surface-variant pt-0.5">
+              <!-- 후기가 1건 이상 등록되면 자동으로 평균 별점과 개수가 표시됩니다 -->
+              <div id="reviews-stats-bar" class="hidden inline-flex items-center gap-2.5">
+                <div class="inline-flex items-center gap-1 font-bold text-on-surface">
+                  <span class="material-symbols-outlined icon-filled text-[18px] text-secondary-accent">star</span>
+                  <span id="reviews-avg-score" class="tabular-nums text-[15px]">0.0</span>
+                  <span class="text-on-surface-variant font-medium">/ 5.0</span>
+                </div>
+                <span class="text-wood/50" aria-hidden="true">|</span>
+                <span id="reviews-total-count" class="font-semibold text-on-surface-variant tabular-nums">총 0개의
+                  이야기</span>
+                <span class="text-wood/50" aria-hidden="true">|</span>
+              </div>
+              <div class="inline-flex items-center gap-2.5 text-[13px]">
+                <a href="https://map.naver.com/v5/search/%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EC%9A%A9%ED%95%B4%EB%A1%9C%2061%20%EC%97%AC%EB%A3%A8%EB%8B%A4"
+                  target="_blank" rel="noopener noreferrer"
+                  class="font-semibold text-[#028A3E] hover:underline inline-flex items-center gap-0.5">
+                  <span>네이버 리뷰</span>
+                  <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+                </a>
+                <span class="text-wood/50" aria-hidden="true">|</span>
+                <a href="https://map.kakao.com/link/search/%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EC%9A%A9%ED%95%B4%EB%A1%9C%2061%20%EC%97%AC%EB%A3%A8%EB%8B%A4"
+                  target="_blank" rel="noopener noreferrer"
+                  class="font-semibold text-[#8A6200] hover:underline inline-flex items-center gap-0.5">
+                  <span>카카오맵 후기</span>
+                  <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <button id="toggle-review-form-btn" type="button" aria-expanded="false" aria-controls="review-form-panel"
+            class="hidden h-11 px-5 rounded-[2px] bg-primary-container hover:bg-primary text-white text-sm font-bold inline-flex items-center justify-center gap-2 shadow-sm transition-colors self-start md:self-auto flex-shrink-0 whitespace-nowrap cursor-pointer">
+            <span class="material-symbols-outlined text-[18px]">edit_square</span>
+            <span>후기 남기기</span>
+          </button>
+        </div>
+
+        <!-- Inline Customer Review Form (collapsible) -->
+        <div id="review-form-panel"
+          class="hidden bg-white border border-wood/35 border-t-2 border-t-primary-container rounded-[2px] p-5 sm:p-6 shadow-[0_6px_20px_-6px_rgba(43,45,47,0.08)]">
+          <div class="flex items-center justify-between gap-2 pb-4 mb-4 border-b border-surface-container">
+            <div>
+              <h3 class="font-display text-[17px] font-extrabold text-primary">여루다 방문 후기 남기기</h3>
+              <p class="text-[13px] text-on-surface-variant mt-0.5">맛있게 드신 메뉴의 별점과 한 줄 이야기를 남겨 주세요.</p>
+            </div>
+            <button id="close-review-form-btn" type="button" aria-label="작성 폼 닫기"
+              class="w-8 h-8 rounded-[2px] bg-surface-container text-on-surface-variant hover:text-primary flex items-center justify-center cursor-pointer">
+              <span class="material-symbols-outlined text-[20px]">close</span>
+            </button>
+          </div>
+
+          <!-- Anti-Spam / Validation / Cooldown Inline Notice -->
+          <div id="review-form-alert" role="alert"
+            class="hidden mb-4 px-4 py-3 rounded-[2px] border text-sm font-semibold leading-relaxed flex items-start gap-2">
+            <span id="review-form-alert-icon" class="material-symbols-outlined text-[19px] flex-shrink-0 mt-0.5">warning</span>
+            <span id="review-form-alert-text"></span>
+          </div>
+
+          <form id="review-submit-form" class="flex flex-col gap-4" novalidate>
+            <!-- Star Rating Picker -->
+            <div class="flex flex-col gap-1.5">
+              <span class="text-[13px] font-bold text-on-surface">별점 선택 <span class="text-error">*</span></span>
+              <div class="flex items-center gap-3 flex-wrap">
+                <div id="review-star-picker" role="radiogroup" aria-label="별점 선택"
+                  class="inline-flex items-center gap-1">
+                  <button type="button" data-star-value="1" aria-label="1점" aria-checked="false" role="radio"
+                    class="p-0.5 text-secondary-accent transition-transform hover:scale-110 cursor-pointer">
+                    <span class="material-symbols-outlined icon-filled text-[28px]">star</span>
+                  </button>
+                  <button type="button" data-star-value="2" aria-label="2점" aria-checked="false" role="radio"
+                    class="p-0.5 text-secondary-accent transition-transform hover:scale-110 cursor-pointer">
+                    <span class="material-symbols-outlined icon-filled text-[28px]">star</span>
+                  </button>
+                  <button type="button" data-star-value="3" aria-label="3점" aria-checked="false" role="radio"
+                    class="p-0.5 text-secondary-accent transition-transform hover:scale-110 cursor-pointer">
+                    <span class="material-symbols-outlined icon-filled text-[28px]">star</span>
+                  </button>
+                  <button type="button" data-star-value="4" aria-label="4점" aria-checked="false" role="radio"
+                    class="p-0.5 text-secondary-accent transition-transform hover:scale-110 cursor-pointer">
+                    <span class="material-symbols-outlined icon-filled text-[28px]">star</span>
+                  </button>
+                  <button type="button" data-star-value="5" aria-label="5점" aria-checked="true" role="radio"
+                    class="p-0.5 text-secondary-accent transition-transform hover:scale-110 cursor-pointer">
+                    <span class="material-symbols-outlined icon-filled text-[28px]">star</span>
+                  </button>
+                </div>
+                <span id="review-rating-text" class="text-sm font-bold text-secondary">5점 · 정말 맛있었어요</span>
+              </div>
+            </div>
+
+            <!-- Author & Ordered Menu -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div class="flex flex-col gap-1.5">
+                <label for="review-author" class="text-[13px] font-bold text-on-surface">작성자 닉네임 <span
+                    class="text-error">*</span></label>
+                <input id="review-author" name="author" type="text" maxlength="20" required placeholder="예: 용담동 단골"
+                  class="h-11 px-3.5 rounded-[2px] bg-[#FAF7F2] border border-wood/40 text-[15px] text-on-surface placeholder:text-on-surface-variant/50 focus:outline-none focus:border-primary-container focus:bg-white transition-colors">
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <label for="review-menu" class="text-[13px] font-bold text-on-surface">드신 메뉴 선택 <span
+                    class="text-error">*</span></label>
+                <select id="review-menu" name="menu" required
+                  class="h-11 px-3 rounded-[2px] bg-[#FAF7F2] border border-wood/40 text-[15px] text-on-surface focus:outline-none focus:border-primary-container focus:bg-white transition-colors">
+                  <option value="">드신 메뉴를 선택해 주세요</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Review Text -->
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center justify-between">
+                <label for="review-text" class="text-[13px] font-bold text-on-surface">한 줄 후기 내용 <span
+                    class="text-error">*</span></label>
+                <span id="review-char-count" class="text-xs font-medium text-on-surface-variant tabular-nums">0 /
+                  150</span>
+              </div>
+              <textarea id="review-text" name="text" rows="3" maxlength="150" required
+                placeholder="음식 맛이나 방문 경험을 150자 이내로 편하게 남겨 주세요."
+                class="p-3.5 rounded-[2px] bg-[#FAF7F2] border border-wood/40 text-[15px] text-on-surface placeholder:text-on-surface-variant/50 leading-relaxed focus:outline-none focus:border-primary-container focus:bg-white transition-colors resize-none"></textarea>
+            </div>
+
+            <!-- Form Actions -->
+            <div class="flex items-center justify-end gap-2.5 pt-2 border-t border-surface-container">
+              <button id="cancel-review-form-btn" type="button"
+                class="h-11 px-5 rounded-[2px] bg-surface-container hover:bg-surface-container-high text-on-surface text-sm font-bold transition-colors cursor-pointer">
+                취소
+              </button>
+              <button id="review-submit-btn" type="submit"
+                class="h-11 px-6 rounded-[2px] bg-primary hover:bg-primary-container disabled:opacity-60 disabled:cursor-not-allowed text-white text-sm font-bold inline-flex items-center gap-1.5 shadow-sm transition-colors cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]">check</span>
+                <span id="review-submit-label">후기 등록하기</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Loading State (shown briefly while connecting to Firestore) -->
+        <div id="reviews-loading-state"
+          class="hidden bg-[#FAF7F2] border border-wood/30 rounded-[2px] px-6 py-10 text-center text-sm font-medium text-on-surface-variant">
+          방문 이야기를 불러오는 중입니다...
+        </div>
+
+        <!-- Empty State Box (shown when no reviews are registered yet) -->
+        <div id="reviews-empty-state"
+          class="bg-[#FAF7F2] border border-wood/40 border-t-2 border-t-[#1E4E79] rounded-[2px] px-6 py-10 sm:py-12 text-center flex flex-col items-center justify-center gap-4 shadow-[0_4px_16px_-4px_rgba(43,45,47,0.06)]">
+          <div
+            class="w-11 h-11 rounded-[2px] bg-white border border-wood/30 text-[#1E4E79] flex items-center justify-center">
+            <span class="material-symbols-outlined text-[24px]">rate_review</span>
+          </div>
+          <p class="text-[15px] sm:text-base font-medium text-on-surface leading-[1.7] max-w-md">
+            아직 등록된 방문 이야기가 없습니다.<br>여루다에서 식사하신 첫 번째 이야기를 남겨주세요!
+          </p>
+          <button id="empty-write-review-btn" type="button" aria-controls="review-form-panel"
+            class="h-11 px-6 rounded-[2px] bg-[#1E4E79] hover:bg-primary text-white text-sm font-bold inline-flex items-center justify-center gap-2 shadow-sm transition-colors cursor-pointer">
+            <span class="material-symbols-outlined text-[18px]">edit_square</span>
+            <span>후기 남기기</span>
+          </button>
+        </div>
+
+        <!-- 3-Column Reviews Grid -->
+        <div id="reviews-grid" class="hidden grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- 3-C. Kitchen Notice Section ("1인 주방의 정성") -->
+    <section id="kitchen-notice" class="w-full py-8 md:py-10 bg-surface-container-low border-y border-wood/15">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 reveal-on-scroll">
+        <div class="diner-card rounded-[2px] p-5 sm:p-6 flex items-start gap-3.5">
+          <div
+            class="w-11 h-11 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant flex items-center justify-center flex-shrink-0">
+            <span class="material-symbols-outlined text-[22px]">skillet</span>
+          </div>
+          <div class="flex flex-col gap-1.5 min-w-0">
+            <h3 class="font-display text-[17px] font-bold text-primary">1인 주방의 정성</h3>
+            <p class="text-[15px] text-on-surface-variant leading-[1.7]">
+              1인 주방에서 주문과 동시에 직접 조리합니다. 가족 손님이나 주문(포장)이 겹칠 때는 시간이 조금 더 걸릴 수 있지만, 그만큼 갓 만든 따뜻한 음식으로 보답하겠습니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Delivery & Takeout Banner -->
+    <section class="w-full py-10 md:py-14">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 reveal-on-scroll">
+        <div
+          class="rounded-2xl p-6 sm:p-8 md:p-10 bg-gradient-to-br from-primary to-primary-container text-on-primary shadow-[0_12px_30px_-8px_rgba(0,55,94,0.35)] flex flex-col items-center text-center gap-5">
+          <div class="w-13 h-13 p-3 rounded-2xl bg-white/15 text-white flex items-center justify-center">
+            <span class="material-symbols-outlined text-[30px]">moped</span>
+          </div>
+          <div class="flex flex-col gap-2.5 max-w-xl">
+            <h2 class="font-display text-[22px] sm:text-[26px] font-extrabold text-white leading-[1.35]">
+              비가 오거나 외출이 번거로운 날엔<br>배달앱으로 만나보세요
+            </h2>
+            <p class="text-[15px] sm:text-base text-on-primary-container leading-[1.7]">
+              배달의민족 · 먹깨비 · 쿠팡이츠에서 <strong class="text-white font-bold">‘여루다’</strong>를 검색하시면 갓 튀긴 수제 돈가스와 불맛 짬뽕을 집 앞까지
+              전해드립니다.
+            </p>
+          </div>
+
+          <!-- 3 Platform Buttons -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 w-full max-w-2xl pt-2">
+            <button type="button" data-open-delivery="baemin"
+              class="group h-[52px] px-4 rounded-xl bg-gradient-to-br from-[#2C9A96] to-[#217C79] hover:from-[#33AAA6] hover:to-[#278B87] text-white text-[15px] font-bold flex items-center justify-center gap-2.5 border border-white/20 shadow-[0_8px_18px_-6px_rgba(17,78,76,0.58)] hover:-translate-y-0.5 hover:shadow-[0_12px_22px_-6px_rgba(33,124,121,0.55)] transition-all duration-200 active:scale-[0.98] cursor-pointer">
+              <span class="w-7 h-7 rounded-lg bg-white/15 flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-[18px]">delivery_dining</span>
+              </span>
+              <span>배달의민족 주문</span>
+            </button>
+            <button type="button" data-open-delivery="mukkebi"
+              class="group h-[52px] px-4 rounded-xl bg-gradient-to-br from-[#D97736] to-[#BA5D22] hover:from-[#E38444] hover:to-[#C9692C] text-white text-[15px] font-bold flex items-center justify-center gap-2.5 border border-white/20 shadow-[0_8px_18px_-6px_rgba(115,48,12,0.58)] hover:-translate-y-0.5 hover:shadow-[0_12px_22px_-6px_rgba(186,93,34,0.55)] transition-all duration-200 active:scale-[0.98] cursor-pointer">
+              <span class="w-7 h-7 rounded-lg bg-white/15 flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-[18px]">takeout_dining</span>
+              </span>
+              <span>먹깨비 주문</span>
+            </button>
+            <button type="button" data-open-delivery="coupang"
+              class="group h-[52px] px-4 rounded-xl bg-gradient-to-br from-[#3489B8] to-[#266E98] hover:from-[#3E97C7] hover:to-[#2E7DA9] text-white text-[15px] font-bold flex items-center justify-center gap-2.5 border border-white/20 shadow-[0_8px_18px_-6px_rgba(18,62,92,0.62)] hover:-translate-y-0.5 hover:shadow-[0_12px_22px_-6px_rgba(38,110,152,0.58)] transition-all duration-200 active:scale-[0.98] cursor-pointer">
+              <span class="w-7 h-7 rounded-lg bg-white/15 flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-[18px]">fastfood</span>
+              </span>
+              <span>쿠팡이츠 주문</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Location, Hours & Info Section -->
+    <section id="location" class="scroll-mt-28 md:scroll-mt-20 w-full pt-4 pb-14 md:pb-20">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col gap-6 reveal-on-scroll">
+        <div class="flex flex-col gap-2">
+          <div
+            class="inline-flex items-center self-start px-3.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[13px] font-bold">
+            오시는 길 및 영업 안내
+          </div>
+          <h2 class="font-display text-[25px] sm:text-[30px] font-extrabold text-primary leading-[1.32]">
+            제주시 용해로 61번지에서<br class="sm:hidden"> 따뜻하게 기다리겠습니다
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <!-- Map View Card -->
+          <div class="lg:col-span-7 diner-card rounded-2xl overflow-hidden flex flex-col">
+            <button type="button" data-open-map
+              class="group relative w-full h-56 sm:h-64 overflow-hidden bg-[#F1ECD9] border-b border-wood/20 text-left cursor-pointer focus:outline-none">
+              <img src="./images/map-location.jpg" alt="제주특별자치도 제주시 용해로 61 여루다 매장 약도" loading="lazy" decoding="async"
+                width="1024" height="764"
+                class="w-full h-full object-contain object-center transition-transform duration-500 group-hover:scale-105">
+              <div
+                class="absolute bottom-3 left-3 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-lg shadow-sm border border-wood/20 flex items-center gap-1.5 text-primary">
+                <span class="material-symbols-outlined text-[18px] text-error">location_on</span>
+                <span class="text-[13px] font-bold">여루다 (용해로 61)</span>
+              </div>
+              <div
+                class="absolute bottom-3 right-3 bg-primary/95 backdrop-blur-md px-3 py-1.5 rounded-lg shadow-sm flex items-center gap-1 text-white group-hover:bg-primary transition-colors">
+                <span class="material-symbols-outlined text-[15px]">open_in_new</span>
+                <span class="text-xs font-semibold">네이버·카카오맵 길찾기</span>
+              </div>
+            </button>
+            <div class="p-5 sm:p-6 flex flex-col gap-4 bg-white flex-1 justify-between">
+              <div class="rounded-xl bg-[#FAF7F2] border border-wood/25 p-4 flex flex-col gap-2.5">
+                <div class="flex items-center gap-1.5 text-primary font-bold text-[15px]">
+                  <span class="material-symbols-outlined text-[19px] text-secondary-accent">local_parking</span>
+                  <span>방문 시간대별 주차 안내</span>
+                </div>
+                <ul class="flex flex-col gap-2 text-[14px] sm:text-[14.5px] text-on-surface-variant leading-[1.65]">
+                  <li class="flex items-start gap-2">
+                    <span class="text-secondary font-bold flex-shrink-0" aria-hidden="true">•</span>
+                    <span><strong class="text-on-surface font-bold tabular-nums">11:00 ~ 14:00 (점심시간):</strong> 매장 바로 옆 대문 앞(1대) 또는 매장 옆 큰길 도로변 주차 가능 (만차 시 인근 출입국관리소 주차장 및 주변 골목 이용 권장)</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-secondary font-bold flex-shrink-0" aria-hidden="true">•</span>
+                    <span><strong class="text-on-surface font-bold tabular-nums">14:00 이후 (저녁 및 그 외 시간):</strong> 매장 옆 대문 앞(1대) 만차 시, 인근 출입국관리소 주차장 또는 주변 골목을 이용해 주세요.</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="grid grid-cols-2 gap-2.5">
+                <button type="button" data-copy-address
+                  class="h-12 rounded-xl bg-surface-container hover:bg-surface-container-high text-primary text-[15px] font-bold flex items-center justify-center gap-1.5 transition-colors cursor-pointer">
+                  <span class="material-symbols-outlined text-[18px]">content_copy</span>
+                  <span>주소 복사</span>
+                </button>
+                <a href="tel:064-755-8717"
+                  class="h-12 rounded-xl bg-primary hover:bg-primary-container text-white text-[15px] font-bold flex items-center justify-center gap-1.5 transition-colors">
+                  <span class="material-symbols-outlined text-[18px]">call</span>
+                  <span>전화 걸기</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Store Information Table Card -->
+          <div
+            class="lg:col-span-5 diner-card rounded-2xl p-5 sm:p-6 flex flex-col justify-between divide-y divide-surface-container">
+            <!-- Live Status Row -->
+            <div class="pb-4 flex flex-col gap-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[13px] font-bold text-on-surface-variant">현재 매장 상태 (제주 기준)</span>
+                <span id="location-live-status"
+                  class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[13px] font-bold bg-emerald-50 text-emerald-800">확인
+                  중</span>
+              </div>
+              <p id="location-live-sub" class="text-[13px] font-medium text-on-surface-variant">10:30 ~ 20:00 (브레이크타임
+                15:00 ~ 17:00)</p>
+            </div>
+
+            <!-- Address -->
+            <div class="py-4 flex items-start gap-3">
+              <span
+                class="material-symbols-outlined text-secondary-accent text-[22px] flex-shrink-0 mt-0.5">store</span>
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span class="text-[13px] font-semibold text-on-surface-variant">주소</span>
+                <span class="text-base text-on-surface font-bold">제주특별자치도 제주시 용해로 61</span>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="py-4 flex items-start gap-3">
+              <span
+                class="material-symbols-outlined text-secondary-accent text-[22px] flex-shrink-0 mt-0.5">phone_in_talk</span>
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span class="text-[13px] font-semibold text-on-surface-variant">전화번호 (포장·문의)</span>
+                <a href="tel:064-755-8717"
+                  class="text-[17px] text-primary font-extrabold underline decoration-primary/40 hover:decoration-primary tabular-nums">064-755-8717</a>
+              </div>
+            </div>
+
+            <!-- Hours -->
+            <div class="py-4 flex items-start gap-3">
+              <span
+                class="material-symbols-outlined text-secondary-accent text-[22px] flex-shrink-0 mt-0.5">schedule</span>
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span class="text-[13px] font-semibold text-on-surface-variant">영업시간</span>
+                <span class="text-base text-on-surface font-bold tabular-nums">10:30 ~ 20:00</span>
+                <span class="text-[13px] font-medium text-on-surface-variant tabular-nums">브레이크타임 15:00 ~ 17:00</span>
+              </div>
+            </div>
+
+            <!-- Closed Notice -->
+            <div class="py-4 flex items-start gap-3">
+              <span class="material-symbols-outlined text-error text-[22px] flex-shrink-0 mt-0.5">event_busy</span>
+              <div class="flex flex-col gap-1 min-w-0">
+                <span class="text-[13px] font-semibold text-on-surface-variant">정기휴무</span>
+                <div class="flex items-center gap-2 flex-wrap">
+                  <span class="text-base text-error font-extrabold">매주 토요일</span>
+                  <span
+                    class="px-2.5 py-0.5 rounded-md bg-surface-container text-[13px] font-semibold text-on-surface">일요일
+                    정상 영업</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Parking Notice -->
+            <div class="pt-4 flex items-start gap-3">
+              <span
+                class="material-symbols-outlined text-secondary-accent text-[22px] flex-shrink-0 mt-0.5">local_parking</span>
+              <div class="flex flex-col gap-0.5 min-w-0">
+                <span class="text-[13px] font-semibold text-on-surface-variant">주차 안내</span>
+                <span class="text-[14.5px] text-on-surface font-semibold leading-[1.6] tabular-nums">
+                  매장 옆 대문 앞 1대 · 큰길 도로변(11:00~14:00) / 만차 시 출입국관리소 주차장·인근 골목 이용
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer (extra bottom padding on mobile <= 768px so sticky bottom bar never overlaps) -->
+    <footer class="w-full bg-primary-container text-white pt-10 pb-24 min-[769px]:pb-12">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col gap-6">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pb-6 border-b border-white/20">
+          <div class="flex items-center gap-3">
+            <img src="./images/logo.png" alt="여루다 로고" width="44" height="44"
+              class="w-11 h-11 object-contain flex-shrink-0">
+            <div>
+              <span class="font-display text-lg font-extrabold text-white block leading-snug">여루다 (YEORUDA)</span>
+              <span class="text-[13px] text-on-primary-container">제주시 용해로 수제 돈가스 · 20년 중식 퓨전 식당</span>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-semibold text-on-primary-container">
+            <a href="#story" class="hover:text-white transition-colors whitespace-nowrap">브랜드 이야기</a>
+            <a href="#menu" class="hover:text-white transition-colors whitespace-nowrap">여루다 차림표</a>
+            <button type="button" data-filter="family" data-scroll-menu
+              class="hover:text-white transition-colors whitespace-nowrap cursor-pointer">가족 외식 추천</button>
+            <a href="#reviews" class="hover:text-white transition-colors whitespace-nowrap">한 줄 이야기</a>
+            <a href="#location" class="hover:text-white transition-colors whitespace-nowrap">오시는 길</a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-[15px] text-on-primary-container">
+          <p class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[18px]">location_on</span>
+            <span>제주특별자치도 제주시 용해로 61</span>
+          </p>
+          <p class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[18px]">call</span>
+            <a href="tel:064-755-8717" class="underline hover:text-white tabular-nums font-semibold">064-755-8717</a>
+          </p>
+          <p class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[18px]">schedule</span>
+            <span class="tabular-nums">10:30 ~ 20:00 (브레이크타임 15:00 ~ 17:00)</span>
+          </p>
+          <p class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[18px]">event_busy</span>
+            <span class="text-secondary-fixed font-semibold">매주 토요일 정기휴무 (일요일 정상 영업)</span>
+          </p>
+        </div>
+
+        <p class="text-[13px] text-on-primary-container/90 pt-2">
+          © 여루다 (YEORUDA). 아이부터 어른까지, 각자 취향대로 고르는 퓨전 한 끼.
+        </p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Mobile Sticky Bottom CTA Bar (visible on screens <= 768px only) -->
+  <div id="mobile-sticky-bar" role="region" aria-label="모바일 빠른 문의 및 길찾기"
+    class="mobile-sticky-bar fixed bottom-0 inset-x-0 z-40 pb-safe bg-[#FAF7F2] border-t border-wood/25 shadow-[0_-4px_16px_rgba(30,78,121,0.09)]">
+    <div class="grid grid-cols-2 gap-2.5 px-3 py-2.5">
+      <a href="tel:064-755-8717"
+        class="h-12 px-2.5 rounded-xl bg-primary-container hover:bg-primary text-white font-bold flex items-center justify-center gap-1.5 shadow-sm transition-colors active:scale-[0.98] text-center">
+        <span class="material-symbols-outlined text-[18px] flex-shrink-0">call</span>
+        <span class="flex flex-col leading-tight sm:flex-row sm:items-center sm:gap-1">
+          <span class="text-[13px] sm:text-sm whitespace-nowrap">전화 문의</span>
+          <span class="text-[11px] sm:text-[13px] font-semibold opacity-95 tabular-nums whitespace-nowrap">(064-755-8717)</span>
+        </span>
+      </a>
+      <button type="button" data-open-map
+        class="h-12 px-2.5 rounded-xl bg-white hover:bg-surface-container-low text-primary border border-primary-container/35 font-bold flex items-center justify-center gap-1.5 shadow-sm transition-colors active:scale-[0.98] cursor-pointer text-center">
+        <span class="material-symbols-outlined text-[18px] text-secondary-accent flex-shrink-0">map</span>
+        <span class="text-[13px] sm:text-sm leading-tight whitespace-nowrap">네이버·카카오맵 길찾기</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       Modals (Responsive: Bottom Sheet on Mobile, Dialog on Desktop)
+       ========================================================= -->
+
+  <!-- 1. Menu Detail Modal -->
+  <div id="menu-detail-modal" role="dialog" aria-modal="true" aria-labelledby="menu-detail-title" aria-hidden="true"
+    class="modal-backdrop hidden fixed inset-0 z-[70] flex items-end sm:items-center justify-center bg-black/55 backdrop-blur-sm sm:p-4">
+    <div
+      class="modal-sheet w-full max-w-md bg-white rounded-t-3xl sm:rounded-2xl overflow-hidden shadow-2xl flex flex-col max-h-[88vh]">
+      <!-- Menu Image Header -->
+      <div id="menu-detail-image"
+        class="w-full h-48 sm:h-52 bg-cover bg-center relative flex-shrink-0 bg-surface-container">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-black/20"></div>
+        <span id="menu-detail-photo-note"
+          class="hidden absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-black/60 text-white text-[11px] font-medium backdrop-blur-sm">
+          대표 상차림 이미지
+        </span>
+        <button type="button" data-close-modal="menu-detail-modal" aria-label="닫기"
+          class="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-black/55 hover:bg-black/75 text-white flex items-center justify-center backdrop-blur-sm transition-colors cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+
+      <!-- Menu Details & Options -->
+      <div class="p-5 sm:p-6 flex flex-col gap-4 overflow-y-auto">
+        <div class="flex flex-col gap-2">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex items-center gap-2 flex-wrap">
+              <h3 id="menu-detail-title" class="font-display text-[22px] font-extrabold text-primary">수제 돈가스</h3>
+              <span id="menu-detail-badge"
+                class="px-2.5 py-0.5 rounded-full bg-error text-on-error text-xs font-bold">대표</span>
+            </div>
+            <span id="menu-detail-price"
+              class="font-display text-[19px] font-extrabold text-secondary tabular-nums whitespace-nowrap">10,000원</span>
+          </div>
+          <p id="menu-detail-desc" class="text-[15px] text-on-surface-variant leading-[1.65]"></p>
+        </div>
+
+        <!-- Option Groups Container -->
+        <div id="menu-detail-options" class="flex flex-col gap-3.5 pt-1"></div>
+
+        <!-- Quantity & Live Total -->
+        <div class="flex items-center justify-between py-3.5 border-y border-surface-container">
+          <div class="flex items-center gap-3">
+            <span class="text-[15px] font-bold text-on-surface">수량</span>
+            <div class="flex items-center gap-2 bg-surface-container-low rounded-xl p-1 border border-wood/25">
+              <button type="button" data-qty-delta="-1" aria-label="수량 감소"
+                class="w-9 h-9 rounded-lg bg-white text-primary flex items-center justify-center shadow-sm hover:bg-surface-container transition-colors cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]">remove</span>
+              </button>
+              <span id="menu-detail-qty"
+                class="w-7 text-center text-base font-extrabold text-on-surface tabular-nums">1</span>
+              <button type="button" data-qty-delta="1" aria-label="수량 증가"
+                class="w-9 h-9 rounded-lg bg-white text-primary flex items-center justify-center shadow-sm hover:bg-surface-container transition-colors cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]">add</span>
+              </button>
+            </div>
+          </div>
+          <div class="flex flex-col items-end">
+            <span id="menu-detail-summary-text" class="text-xs font-medium text-on-surface-variant">기본 × 1개</span>
+            <span id="menu-detail-total"
+              class="font-display text-[22px] font-extrabold text-secondary tabular-nums">10,000원</span>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="flex flex-col gap-2 pb-1">
+          <div class="grid grid-cols-2 gap-2.5">
+            <a href="tel:064-755-8717"
+              class="h-12 rounded-xl bg-surface-container hover:bg-surface-container-high text-primary text-[15px] font-bold flex items-center justify-center gap-1.5 transition-colors">
+              <span class="material-symbols-outlined text-[18px]">call</span>
+              <span>전화·포장 주문</span>
+            </a>
+            <button type="button" data-open-delivery="baemin"
+              class="h-12 rounded-xl bg-primary hover:bg-primary-container text-white text-[15px] font-bold flex items-center justify-center gap-1.5 shadow-sm transition-colors cursor-pointer">
+              <span class="material-symbols-outlined text-[18px]">moped</span>
+              <span>배달앱 주문</span>
+            </button>
+          </div>
+          <button id="menu-copy-summary-btn" type="button"
+            class="h-11 rounded-xl border border-wood/35 text-on-surface-variant hover:text-primary hover:border-primary/40 text-[13px] font-semibold flex items-center justify-center gap-1.5 transition-colors cursor-pointer">
+            <span class="material-symbols-outlined text-[16px]">content_copy</span>
+            <span>선택한 메뉴·옵션 메모 복사하기</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Delivery App Modal -->
+  <div id="delivery-app-modal" role="dialog" aria-modal="true" aria-labelledby="delivery-modal-title" aria-hidden="true"
+    class="modal-backdrop hidden fixed inset-0 z-[70] flex items-end sm:items-center justify-center bg-black/55 backdrop-blur-sm sm:p-4">
+    <div
+      class="modal-sheet w-full max-w-md bg-white rounded-t-3xl sm:rounded-2xl p-6 pb-8 sm:pb-6 shadow-2xl flex flex-col gap-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span id="delivery-app-badge" class="px-2.5 py-1 rounded-full text-white text-xs font-bold"
+            style="background-color: #2AC1BC;">배달의민족</span>
+          <h3 id="delivery-modal-title" class="font-display text-base font-extrabold text-primary">여루다 (YEORUDA)</h3>
+        </div>
+        <button type="button" data-close-modal="delivery-app-modal" aria-label="닫기"
+          class="w-8 h-8 rounded-full bg-surface-container text-on-surface-variant hover:text-primary flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+
+      <!-- Platform Switcher -->
+      <div class="flex gap-2">
+        <button type="button" data-delivery-switch="baemin"
+          class="flex-1 py-2 px-2 rounded-lg text-xs font-bold bg-primary text-on-primary cursor-pointer">배달의민족</button>
+        <button type="button" data-delivery-switch="mukkebi"
+          class="flex-1 py-2 px-2 rounded-lg text-xs font-semibold bg-surface-container text-on-surface-variant cursor-pointer">먹깨비</button>
+        <button type="button" data-delivery-switch="coupang"
+          class="flex-1 py-2 px-2 rounded-lg text-xs font-semibold bg-surface-container text-on-surface-variant cursor-pointer">쿠팡이츠</button>
+      </div>
+
+      <div class="flex flex-col gap-1.5 bg-surface-container-low rounded-xl p-4">
+        <p id="delivery-app-message" class="text-[15px] text-on-surface font-semibold leading-[1.6]">
+          배달의민족 앱에서 '여루다'를 검색하시면 바로 주문하실 수 있습니다.
+        </p>
+        <p class="text-[13px] text-on-surface-variant leading-relaxed">
+          매장명을 복사해 배달앱 검색창에 붙여넣으면 빠르게 찾을 수 있습니다.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2.5 pt-1">
+        <button type="button" data-copy-store-name
+          class="w-full h-11 rounded-xl bg-surface-container hover:bg-surface-container-high text-primary text-sm font-bold flex items-center justify-center gap-2 transition-colors cursor-pointer">
+          <span class="material-symbols-outlined text-[18px]">content_copy</span>
+          <span>매장명 ‘여루다’ 복사하기</span>
+        </button>
+        <a id="delivery-app-link" href="https://www.baemin.com/" target="_blank" rel="noopener noreferrer"
+          class="w-full h-12 rounded-xl text-white text-[15px] font-bold flex items-center justify-center gap-2 shadow-sm transition-opacity hover:opacity-95"
+          style="background-color: #2AC1BC;">
+          <span class="material-symbols-outlined text-[20px]">open_in_new</span>
+          <span>배달앱 페이지로 이동</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Map Navigation Modal -->
+  <div id="map-link-modal" role="dialog" aria-modal="true" aria-labelledby="map-modal-title" aria-hidden="true"
+    class="modal-backdrop hidden fixed inset-0 z-[70] flex items-end sm:items-center justify-center bg-black/55 backdrop-blur-sm sm:p-4">
+    <div
+      class="modal-sheet w-full max-w-md bg-white rounded-t-3xl sm:rounded-2xl p-6 pb-8 sm:pb-6 shadow-2xl flex flex-col gap-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary text-[22px]">map</span>
+          <h3 id="map-modal-title" class="font-display text-base font-extrabold text-primary">여루다 길찾기 연결</h3>
+        </div>
+        <button type="button" data-close-modal="map-link-modal" aria-label="닫기"
+          class="w-8 h-8 rounded-full bg-surface-container text-on-surface-variant hover:text-primary flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <p class="text-[15px] text-on-surface-variant leading-[1.65]">
+        <strong class="text-on-surface">제주특별자치도 제주시 용해로 61</strong> 여루다 매장으로 바로 길찾기를 연결합니다.
+      </p>
+      <div class="flex flex-col gap-2.5 pt-1">
+        <a href="https://map.naver.com/v5/search/%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EC%9A%A9%ED%95%B4%EB%A1%9C%2061"
+          target="_blank" rel="noopener noreferrer"
+          class="w-full h-12 rounded-xl bg-[#03C75A] hover:bg-[#02b350] text-white text-[15px] font-bold flex items-center justify-center gap-2 shadow-sm transition-colors">
+          <span class="material-symbols-outlined text-[20px]">open_in_new</span>
+          <span>네이버 지도에서 열기</span>
+        </a>
+        <a href="https://map.kakao.com/link/search/%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%EC%9A%A9%ED%95%B4%EB%A1%9C%2061"
+          target="_blank" rel="noopener noreferrer"
+          class="w-full h-12 rounded-xl bg-[#FEE500] hover:bg-[#f2da00] text-[#191919] text-[15px] font-bold flex items-center justify-center gap-2 shadow-sm transition-colors">
+          <span class="material-symbols-outlined text-[20px]">open_in_new</span>
+          <span>카카오맵에서 열기</span>
+        </a>
+        <button type="button" data-copy-address
+          class="w-full h-11 rounded-xl bg-surface-container hover:bg-surface-container-high text-primary text-sm font-bold flex items-center justify-center gap-2 transition-colors cursor-pointer">
+          <span class="material-symbols-outlined text-[18px]">content_copy</span>
+          <span>도로명 주소 복사하기</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="app-toast" role="status" aria-live="polite" class="toast-container">
+    <div
+      class="flex items-center gap-2 px-4 py-3 rounded-xl bg-on-surface text-white text-sm font-medium shadow-xl whitespace-nowrap">
+      <span id="app-toast-icon" class="material-symbols-outlined text-[18px] text-secondary-fixed">check_circle</span>
+      <span id="app-toast-message">복사되었습니다.</span>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="./js/menu-data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+
+</html>
