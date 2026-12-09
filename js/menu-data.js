@@ -65,7 +65,7 @@ window.YEORUDA_DATA = {
       id: 'noodle',
       name: '면류',
       icon: 'ramen_dining',
-      subtitle: '20년 중식 불맛',
+      subtitle: '20년 중식 직화',
       notice: '※ 면 메뉴는 밥으로 변경 가능 / 모든 메뉴 곱빼기 가능 (치즈돈가스 제외)',
       layout: 'card'
     },
@@ -87,16 +87,16 @@ window.YEORUDA_DATA = {
 
   familyCombos: [
     {
-      title: '아이 1 + 어른 2 가족 추천 한 상',
-      description: '아이들이 좋아하는 바삭한 수제 돈가스와 어른 입맛의 불맛 짬뽕·흑돼지 제육덮밥 조합',
-      items: ['cutlet', 'jjamppong', 'jeyuk', 'fried_shrimp'],
-      totalPrice: 33000
+      title: '온 가족 외식 추천',
+      description: '바삭한 흑돼지 돈가스와 직화 해물 짬뽕, 고추 잡채돈가스·흑돼지 제육덮밥에 난자완스까지 온 가족이 푸짐하게 즐기는 한 상',
+      items: ['cutlet', 'seafood_jjamppong', 'pepper_japchae_cutlet', 'jeyuk', 'nanjawanseu'],
+      totalPrice: 45000
     },
     {
-      title: '순한 맛 중심 온 가족 한 상',
-      description: '매운 음식을 못 드시는 분과 아이까지 모두가 편하게 즐기는 고소하고 깊은 조합',
-      items: ['cheese_cutlet', 'nagasaki_jjamppong', 'jokbal_set', 'cream_shrimp'],
-      totalPrice: 40000
+      title: '든든한 2인 추천',
+      description: '바삭한 흑돼지 돈가스에 매콤한 특제 볶음 짬뽕을 곁들이는 단골 추천 조합',
+      items: ['cutlet', 'bokkeum_jjamppong'],
+      totalPrice: 30000
     }
   ],
 
@@ -105,7 +105,7 @@ window.YEORUDA_DATA = {
     {
       id: 'cutlet',
       category: 'cutlet',
-      title: '수제 돈가스',
+      title: '흑돼지 돈가스',
       price: 10000,
       priceText: '10,000원',
       badges: [
@@ -114,9 +114,9 @@ window.YEORUDA_DATA = {
       ],
       modalBadge: '대표 · 아이 추천',
       familyPick: true,
-      desc: '매일 직접 손질해 튀겨낸 바삭하고 두툼한 100% 수제 돈가스',
-      detailDesc: '기성품을 쓰지 않고 매일 아침 직접 손질한 국내산 등심을 주문 즉시 바삭하게 튀겨내는 여루다 대표 메뉴입니다.',
-      image: './images/menu-cutlet.jpg',
+      desc: '매일 직접 손질해 튀겨낸 바삭하고 두툼한 100% 수제 흑돼지 돈가스',
+      detailDesc: '기성품을 쓰지 않고 매일 아침 직접 손질한 제주 흑돼지 등심을 주문 즉시 바삭하게 튀겨내는 여루다 대표 메뉴입니다.',
+      image: './images/menu-cutlet.jpg?v=4',
       optionGroups: [
         {
           label: '양 선택',
@@ -138,7 +138,7 @@ window.YEORUDA_DATA = {
       familyPick: true,
       desc: '고소한 치즈를 듬뿍 품은 부드러운 수제 돈가스',
       detailDesc: '바삭한 튀김옷 속에 고소한 치즈를 듬뿍 채워 아이부터 어른까지 부담 없이 즐기는 인기 수제 돈가스입니다. (치즈돈가스는 곱빼기 불가)',
-      image: './images/menu-cheese-cutlet.jpg',
+      image: './images/menu-cheese-cutlet.jpg?v=3',
       optionGroups: [
         {
           label: '구성',
@@ -152,10 +152,10 @@ window.YEORUDA_DATA = {
       title: '매콤 해물 돈가스',
       price: 11000,
       priceText: '11,000원',
-      badges: [{ label: '어른 추천', tone: 'blue' }],
-      modalBadge: '어른 추천',
+      badges: [{ label: '여루다 시그니처', tone: 'signature' }],
+      modalBadge: '여루다 시그니처',
       familyPick: false,
-      desc: '바삭한 수제 돈가스 위에 중식 불맛으로 볶아낸 매콤한 해물을 올린 퓨전 메뉴',
+      desc: '바삭한 수제 돈가스 위에 중식 직화로 볶아낸 매콤한 해물을 올린 퓨전 메뉴',
       detailDesc: '수제 돈가스의 바삭함과 20년 중식 내공의 매콤한 해물 볶음이 한 접시에 어우러진 여루다만의 퓨전 별미입니다.',
       image: './images/menu-spicy-seafood-cutlet.jpg',
       optionGroups: [
@@ -174,10 +174,13 @@ window.YEORUDA_DATA = {
       title: '고추 잡채돈가스',
       price: 11000,
       priceText: '11,000원',
-      badges: [{ label: '어른 추천', tone: 'blue' }],
-      modalBadge: '어른 추천',
-      familyPick: false,
-      desc: '아삭한 고추잡채의 불향과 수제 돈가스가 어우러진 별미',
+      badges: [
+        { label: '여루다 시그니처', tone: 'signature' },
+        { label: '별미 추천', tone: 'warm' }
+      ],
+      modalBadge: '여루다 시그니처 · 별미 추천',
+      familyPick: true,
+      desc: '아삭한 고추잡채의 직화 풍미와 수제 돈가스가 어우러진 별미',
       detailDesc: '센 불에 아삭하게 볶아낸 고추잡채의 감칠맛과 바삭한 수제 돈가스가 조화롭게 어우러집니다.',
       image: './images/menu-pepper-japchae-cutlet.jpg',
       optionGroups: [
@@ -198,11 +201,11 @@ window.YEORUDA_DATA = {
       title: '고기 짬뽕',
       price: 10000,
       priceText: '10,000원',
-      badges: [{ label: '어른 추천', tone: 'blue' }],
-      modalBadge: '어른 추천',
+      badges: [{ label: '대표', tone: 'accent' }],
+      modalBadge: '대표',
       familyPick: true,
-      desc: '20년 중식 화력으로 볶아내 깊고 진한 불맛을 살린 고기 짬뽕',
-      detailDesc: '2004년부터 이어온 중식 화력으로 채소와 고기를 웍에 볶아내 깊고 진한 불향과 묵직한 국물 맛을 냅니다.',
+      desc: '20년 중식 직화 화력으로 볶아내 깊고 진한 풍미를 살린 고기 짬뽕',
+      detailDesc: '2004년부터 이어온 중식 직화 화력으로 채소와 고기를 웍에 볶아내 깊고 진한 풍미와 묵직한 국물 맛을 냅니다.',
       image: './images/menu-jjamppong.jpg',
       optionGroups: [
         {
@@ -217,7 +220,7 @@ window.YEORUDA_DATA = {
           label: '양 선택',
           options: [
             { label: '보통', extra: 0 },
-            { label: '곱빼기 (+1,000원)', extra: 1000 }
+            { label: '곱빼기 (+2,000원)', extra: 2000 }
           ]
         }
       ]
@@ -228,11 +231,11 @@ window.YEORUDA_DATA = {
       title: '해물 짬뽕',
       price: 10000,
       priceText: '10,000원',
-      badges: [{ label: '어른 추천', tone: 'blue' }],
-      modalBadge: '어른 추천',
-      familyPick: false,
-      desc: '신선한 해산물을 듬뿍 넣고 얼큰하게 끓여낸 시원한 해물 짬뽕',
-      detailDesc: '신선한 해산물의 시원한 감칠맛과 중식 불맛이 어우러져 속이 확 풀리는 얼큰한 해물 짬뽕입니다.',
+      badges: [],
+      modalBadge: '',
+      familyPick: true,
+      desc: '신선한 해산물을 듬뿍 넣고 직화로 얼큰하게 끓여낸 시원한 해물 짬뽕',
+      detailDesc: '신선한 해산물의 시원한 감칠맛과 중식 직화 풍미가 어우러져 속이 확 풀리는 얼큰한 해물 짬뽕입니다.',
       image: './images/menu-seafood-jjamppong.jpg',
       optionGroups: [
         {
@@ -247,7 +250,7 @@ window.YEORUDA_DATA = {
           label: '양 선택',
           options: [
             { label: '보통', extra: 0 },
-            { label: '곱빼기 (+1,000원)', extra: 1000 }
+            { label: '곱빼기 (+2,000원)', extra: 2000 }
           ]
         }
       ]
@@ -258,11 +261,11 @@ window.YEORUDA_DATA = {
       title: '나가사키 짬뽕',
       price: 11000,
       priceText: '11,000원',
-      badges: [{ label: '순한 국물', tone: 'warm' }],
-      modalBadge: '순한 국물 · 가족 추천',
+      badges: [],
+      modalBadge: '',
       familyPick: true,
-      desc: '매운 음식을 못 드시는 분도 즐기기 좋은 깊고 진한 백짬뽕',
-      detailDesc: '맵지 않고 깊고 구수하게 우려낸 진한 백짬뽕으로, 아이와 어르신 모두가 편안하게 즐기실 수 있습니다.',
+      desc: '매운 음식을 못 드시는 분도 즐기기 좋은 깊고 진한 짬뽕',
+      detailDesc: '맵지 않고 깊고 구수하게 우려낸 진한 짬뽕으로, 아이와 어르신 모두가 편안하게 즐기실 수 있습니다.',
       image: './images/menu-nagasaki-jjamppong.jpg',
       optionGroups: [
         {
@@ -276,7 +279,7 @@ window.YEORUDA_DATA = {
           label: '양 선택',
           options: [
             { label: '보통', extra: 0 },
-            { label: '곱빼기 (+1,000원)', extra: 1000 }
+            { label: '곱빼기 (+2,000원)', extra: 2000 }
           ]
         }
       ]
@@ -291,9 +294,8 @@ window.YEORUDA_DATA = {
       modalBadge: '인기 별미',
       familyPick: false,
       desc: '특제 양념과 해물·채소를 센 불에 볶아낸 감칠맛 가득 볶음 짬뽕',
-      detailDesc: '국물 없이 특제 양념과 해물·채소를 강한 화력으로 볶아내 면발에 불향이 배어든 인기 별미입니다.',
-      image: './images/hero.jpg',
-      hasOwnPhoto: false,
+      detailDesc: '국물 없이 특제 양념과 해물·채소를 강한 화력으로 볶아내 면발에 직화 풍미가 배어든 인기 별미입니다.',
+      image: './images/menu-bokkeum-jjamppong.jpg',
       optionGroups: [
         {
           label: '인원 · 맛 선택',
@@ -305,6 +307,8 @@ window.YEORUDA_DATA = {
         }
       ]
     },
+    /* =========================================================================
+       [겨울 시즌 숨김 — 내년 여름 재오픈 시 아래 주석을 해제해 주세요]
     {
       id: 'blackpork_naengjjamppong',
       category: 'noodle',
@@ -320,17 +324,10 @@ window.YEORUDA_DATA = {
       image: './images/menu-blackpork-naengjjamppong.jpg',
       optionGroups: [
         {
-          label: '구성 선택',
-          options: [
-            { label: '면', extra: 0 },
-            { label: '밥으로 변경', extra: 0 }
-          ]
-        },
-        {
           label: '양 선택',
           options: [
             { label: '보통', extra: 0 },
-            { label: '곱빼기 (+1,000원)', extra: 1000 }
+            { label: '곱빼기 (+2,000원)', extra: 2000 }
           ]
         }
       ]
@@ -345,26 +342,20 @@ window.YEORUDA_DATA = {
       modalBadge: '여름 한정',
       familyPick: false,
       summerSpecial: true,
-      desc: '쫄깃하고 담백한 족발 편육과 아삭한 채소, 살얼음 동동 매콤새콤 육수가 어우러진 시원한 보양 냉짬뽕',
-      detailDesc: '쫄깃하고 담백하게 삶아낸 족발 편육을 그릇 가득 올리고 아삭한 채소와 달걀 지단, 살얼음 매콤새콤 특제 육수를 더한 여름 한정 보양 냉짬뽕입니다.',
+      desc: '쫄깃하고 담백한 족발과 아삭한 채소, 살얼음 동동 매콤새콤 육수가 어우러진 시원한 보양 냉짬뽕',
+      detailDesc: '쫄깃하고 담백하게 삶아낸 족발을 그릇 가득 올리고 아삭한 채소와 달걀 지단, 살얼음 매콤새콤 특제 육수를 더한 여름 한정 보양 냉짬뽕입니다.',
       image: './images/menu-jokbal-naengjjamppong.jpg',
       optionGroups: [
-        {
-          label: '구성 선택',
-          options: [
-            { label: '면', extra: 0 },
-            { label: '밥으로 변경', extra: 0 }
-          ]
-        },
         {
           label: '양 선택',
           options: [
             { label: '보통', extra: 0 },
-            { label: '곱빼기 (+1,000원)', extra: 1000 }
+            { label: '곱빼기 (+2,000원)', extra: 2000 }
           ]
         }
       ]
     },
+       ========================================================================= */
 
     // 덮밥·정식
     {
@@ -373,13 +364,10 @@ window.YEORUDA_DATA = {
       title: '흑돼지 제육덮밥',
       price: 8000,
       priceText: '8,000원',
-      badges: [
-        { label: '대표', tone: 'accent' },
-        { label: '어른 추천', tone: 'blue' }
-      ],
-      modalBadge: '대표 · 어른 추천',
+      badges: [{ label: '대표', tone: 'accent' }],
+      modalBadge: '대표',
       familyPick: true,
-      desc: '제주 흑돼지를 20년 중식 불맛으로 볶아내 푸짐하게 담은 든든한 한 끼',
+      desc: '제주 흑돼지를 20년 중식 직화로 볶아내 푸짐하게 담은 든든한 한 끼',
       detailDesc: '제주 흑돼지를 특제 양념과 중식 화력으로 빠르게 볶아내 밥 한 그릇 뚝딱 비우게 되는 여루다 대표 덮밥입니다.',
       image: './images/menu-jeyuk.jpg',
       optionGroups: [
@@ -434,8 +422,7 @@ window.YEORUDA_DATA = {
       familyPick: true,
       desc: '바삭하게 튀겨내 아이들이 좋아하는 고소한 새우튀김',
       detailDesc: '주문 즉시 노릇하고 바삭하게 튀겨내 아이들 간식이나 식사 곁들임으로 인기가 많습니다.',
-      image: './images/hero.jpg',
-      hasOwnPhoto: false,
+      image: './images/menu-fried-shrimp.jpg',
       icon: 'set_meal',
       optionGroups: [
         {
@@ -455,8 +442,7 @@ window.YEORUDA_DATA = {
       familyPick: true,
       desc: '부드러운 게살의 풍미가 살아있는 바삭한 게살튀김',
       detailDesc: '겉은 바삭하고 속은 부드러운 게살 풍미가 살아있어 남녀노소 부담 없이 곁들이기 좋습니다.',
-      image: './images/hero.jpg',
-      hasOwnPhoto: false,
+      image: './images/menu-fried-crab.jpg',
       icon: 'tapas',
       optionGroups: [
         {
@@ -466,40 +452,19 @@ window.YEORUDA_DATA = {
       ]
     },
     {
-      id: 'cream_shrimp',
+      id: 'nanjawanseu',
       category: 'side',
-      title: '크림새우',
+      title: '난자완스',
       price: 6000,
       priceText: '6,000원',
       badges: [{ label: '온 가족 곁들임', tone: 'blue' }],
       modalBadge: '온 가족 곁들임',
       familyPick: true,
-      desc: '바삭한 새우에 부드럽고 달콤한 특제 크림소스를 곁들인 인기 메뉴',
-      detailDesc: '갓 튀겨낸 새우에 달콤하고 부드러운 특제 크림소스를 버무려 온 가족 식탁에 함께 올리기 좋습니다.',
+      desc: '부드러운 고기 완자와 아삭한 채소를 중식 특제 소스로 볶아낸 인기 곁들임',
+      detailDesc: '부드럽게 빚은 고기 완자와 채소를 중식 특제 소스에 촉촉하게 볶아내 온 가족 식탁에 함께 올리기 좋은 별미입니다.',
       image: './images/hero.jpg',
       hasOwnPhoto: false,
       icon: 'dinner_dining',
-      optionGroups: [
-        {
-          label: '구성',
-          options: [{ label: '기본', extra: 0 }]
-        }
-      ]
-    },
-    {
-      id: 'kkansho_shrimp',
-      category: 'side',
-      title: '깐쇼새우',
-      price: 6000,
-      priceText: '6,000원',
-      badges: [{ label: '온 가족 곁들임', tone: 'blue' }],
-      modalBadge: '온 가족 곁들임',
-      familyPick: true,
-      desc: '매콤달콤한 중식 칠리소스로 볶아낸 탱글한 깐쇼새우',
-      detailDesc: '탱글한 새우를 중식 칠리소스에 매콤달콤하게 볶아내 식사와 함께 곁들이면 더욱 풍성해집니다.',
-      image: './images/hero.jpg',
-      hasOwnPhoto: false,
-      icon: 'local_fire_department',
       optionGroups: [
         {
           label: '구성',

@@ -68,6 +68,8 @@
 
   function getBadgeClasses(tone) {
     switch (tone) {
+      case 'signature':
+        return 'bg-primary-container text-white';
       case 'accent':
         return 'bg-error text-on-error';
       case 'warm':
@@ -277,18 +279,29 @@
     const summerAttr = item.summerSpecial ? 'true' : 'false';
 
     if (isCompact) {
+      const hasCompactPhoto = item.hasOwnPhoto !== false;
+      const compactThumbHtml = hasCompactPhoto
+        ? `<div class="w-full h-36 sm:h-40 rounded-lg overflow-hidden bg-surface-container">
+             <img src="${item.image}" alt="${item.title}" decoding="async"
+               class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" />
+           </div>`
+        : `<div class="w-full h-36 sm:h-40 rounded-lg bg-gradient-to-br from-secondary-fixed/75 to-surface-container flex flex-col items-center justify-center text-secondary gap-1.5 border border-[#B5895A]/25">
+             <span class="material-symbols-outlined text-[30px]">${item.icon || 'tapas'}</span>
+             <span class="text-xs font-bold">${item.modalBadge || '추가 메뉴'}</span>
+           </div>`;
+
       return `
         <button type="button"
           data-open-menu="${item.id}"
           data-family-pick="${familyAttr}"
           data-summer-special="${summerAttr}"
-          class="menu-item-card diner-card diner-card-interactive rounded-xl p-4 text-left flex flex-col justify-between gap-2.5 w-full h-full">
-          <div class="flex flex-col gap-1.5">
-            <div class="flex items-center justify-between gap-2">
+          class="menu-item-card group diner-card diner-card-interactive rounded-xl p-3.5 text-left flex flex-col justify-between gap-3 w-full h-full">
+          <div class="flex flex-col gap-2">
+            ${compactThumbHtml}
+            <div class="flex items-center justify-between gap-2 pt-0.5">
+              <span class="font-display text-[17px] font-bold text-on-surface group-hover:text-primary transition-colors">${item.title}</span>
               <div class="flex flex-wrap gap-1">${badgesHtml}</div>
-              <span class="material-symbols-outlined text-[18px] text-wood">${item.icon || 'tapas'}</span>
             </div>
-            <span class="font-display text-[17px] font-bold text-on-surface">${item.title}</span>
             <p class="text-[13px] text-on-surface-variant line-clamp-2 leading-[1.55]">${item.desc}</p>
           </div>
           <div class="flex items-center justify-between pt-2 border-t border-surface-container">
@@ -350,7 +363,7 @@
 
       const isCompact = cat.layout === 'compact';
       const gridClass = isCompact
-        ? 'grid grid-cols-2 md:grid-cols-4 gap-3'
+        ? 'grid grid-cols-1 sm:grid-cols-3 gap-3'
         : 'grid grid-cols-1 md:grid-cols-2 gap-3.5';
 
       return `
@@ -526,7 +539,11 @@
       photoBadge.classList.toggle('hidden', item.hasOwnPhoto !== false);
     }
     if (titleEl) titleEl.textContent = item.title;
-    if (badgeEl) badgeEl.textContent = item.modalBadge;
+    if (badgeEl) {
+      const hasBadge = Boolean(item.modalBadge);
+      badgeEl.textContent = item.modalBadge || '';
+      badgeEl.classList.toggle('hidden', !hasBadge);
+    }
     if (priceEl) priceEl.textContent = formatWon(item.price);
     if (descEl) descEl.textContent = item.detailDesc || item.desc;
     if (qtyEl) qtyEl.textContent = '1';
@@ -972,6 +989,17 @@
   const REVIEW_COOLDOWN_MS = 60 * 60 * 1000; // 1시간 (3,600,000ms)
   const MAX_REVIEW_LENGTH = 150;
 
+  // 관리자 모드 여부 (?admin=true 로 접속 시에만 후기 삭제 버튼 노출)
+  function checkAdminMode() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      return params.get('admin') === 'true';
+    } catch {
+      return false;
+    }
+  }
+  const IS_ADMIN_MODE = checkAdminMode();
+
   // 광고성 URL 및 비속어 차단 목록
   const AD_URL_PATTERN = /(https?:\/\/|https?\b|www\.|www\b|\.[a-z]{0,2}(?:com|kr|net|org|io|me)\b|bit\.ly|open\.kakao|t\.me)/i;
   const PROFANITY_LIST = [
@@ -1134,6 +1162,16 @@
     return html;
   }
 
+  function getPinnedReviewsStats() {
+    const pinnedEls = document.querySelectorAll('#pinned-best-reviews [data-pinned-rating]');
+    let sum = 0;
+    pinnedEls.forEach((el) => {
+      const rating = Number(el.getAttribute('data-pinned-rating'));
+      sum += Number.isFinite(rating) ? rating : 5;
+    });
+    return { count: pinnedEls.length, sum };
+  }
+
   function renderReviews() {
     const grid = document.getElementById('reviews-grid');
     const emptyBox = document.getElementById('reviews-empty-state');
@@ -1144,28 +1182,30 @@
     if (!grid) return;
 
     const allReviews = getActiveReviews();
-    const total = allReviews.length;
-    const isEmpty = total === 0;
+    const liveTotal = allReviews.length;
+    const pinnedStats = getPinnedReviewsStats();
+    const combinedTotal = pinnedStats.count + liveTotal;
+    const hasAnyReview = combinedTotal > 0;
 
     if (statsBar) {
-      statsBar.classList.toggle('hidden', isEmpty);
+      statsBar.classList.toggle('hidden', !hasAnyReview);
     }
-    if (!isEmpty) {
-      const sum = allReviews.reduce((acc, r) => acc + (Number(r.rating) || 5), 0);
-      const avg = (sum / total).toFixed(1);
+    if (hasAnyReview) {
+      const liveSum = allReviews.reduce((acc, r) => acc + (Number(r.rating) || 5), 0);
+      const avg = ((pinnedStats.sum + liveSum) / combinedTotal).toFixed(1);
       if (avgEl) avgEl.textContent = avg;
-      if (countEl) countEl.textContent = `총 ${total}개의 이야기`;
+      if (countEl) countEl.textContent = `총 ${combinedTotal}개의 이야기`;
     }
 
     if (emptyBox) {
-      emptyBox.classList.toggle('hidden', !isEmpty);
+      emptyBox.classList.toggle('hidden', hasAnyReview);
     }
-    grid.classList.toggle('hidden', isEmpty);
+    grid.classList.toggle('hidden', liveTotal === 0);
     if (headerWriteBtn) {
-      headerWriteBtn.classList.toggle('hidden', isEmpty);
+      headerWriteBtn.classList.toggle('hidden', !hasAnyReview);
     }
 
-    if (isEmpty) {
+    if (liveTotal === 0) {
       grid.innerHTML = '';
       return;
     }
@@ -1205,14 +1245,10 @@
                 </div>
                 <span class="text-xs text-on-surface-variant tabular-nums">${safeDate}</span>
               </div>
-              ${
-                rev.isUser
-                  ? `<button type="button" data-delete-review="${escapeHtml(rev.id)}"
-                       class="px-2.5 py-1 rounded-[2px] text-xs font-semibold text-on-surface-variant hover:text-error hover:bg-surface-container transition-colors flex-shrink-0 cursor-pointer">
-                       삭제
-                     </button>`
-                  : ''
-              }
+              <button type="button" data-delete-review="${escapeHtml(rev.id)}"
+                class="${IS_ADMIN_MODE ? '' : 'hidden '}px-2.5 py-1 rounded-[2px] text-xs font-semibold text-error/80 hover:text-error hover:bg-rose-50 border border-rose-200 transition-colors flex-shrink-0 cursor-pointer">
+                삭제
+              </button>
             </div>
           </article>
         `;
@@ -1390,10 +1426,13 @@
   }
 
   async function deleteUserReview(reviewId) {
+    if (!IS_ADMIN_MODE) return;
+    if (!window.confirm('이 방문 후기를 삭제하시겠습니까?')) return;
+
     if (isFirestoreActive && firestoreDb) {
       try {
         await firestoreDb.collection('reviews').doc(reviewId).delete();
-        showToast('작성하신 후기가 삭제되었습니다.', 'delete');
+        showToast('선택하신 후기가 삭제되었습니다.', 'delete');
       } catch (err) {
         console.error('[YEORUDA] Firestore delete error:', err);
         showToast('후기 삭제 권한이 없거나 오류가 발생했습니다.', 'error');
@@ -1404,10 +1443,16 @@
     const updated = loadLocalReviews().filter((r) => r.id !== reviewId);
     saveLocalReviews(updated);
     renderReviews();
-    showToast('작성하신 후기가 삭제되었습니다.', 'delete');
+    showToast('선택하신 후기가 삭제되었습니다.', 'delete');
   }
 
   function initReviewsSection() {
+    // Show subtle admin badge when ?admin=true is active
+    const adminBadge = document.getElementById('reviews-admin-badge');
+    if (adminBadge) {
+      adminBadge.classList.toggle('hidden', !IS_ADMIN_MODE);
+    }
+
     // Populate menu select options
     const menuSelect = document.getElementById('review-menu');
     if (menuSelect && Array.isArray(DATA.menus)) {
